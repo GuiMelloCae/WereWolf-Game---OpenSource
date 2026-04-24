@@ -31,5 +31,9 @@ void setup() {
 }
 
 void loop() {
+  if (Tela == "Menu1")
+  {
+    delay(100);
+  }
   delay(100);
 }
